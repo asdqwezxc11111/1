@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<script>
+const links = {
+  yt: "https://youtube.com",
+  tg: "https://t.me/telegram"
+};
+const key = location.pathname.replace(/^\/|\/$/g, "");
+if (Object.hasOwn(links, key)) location.replace(links[key]);
+else document.write("Нет такой ссылки");
+</script>
